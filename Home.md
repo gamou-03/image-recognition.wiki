@@ -15,5 +15,5 @@ This is an example of 3 layers convolution network, in our case, the following s
 
 # Analysis
 
-A small analysis is doned of the epoch (loop of optimization)
+A small analysis is done of the epoch (loop of optimization)
 
