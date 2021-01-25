@@ -1,0 +1,19 @@
+# Introduction
+
+This is project to understand the Convolution Network.
+
+It is coded with Python version 3.6.8 and tensorflow version 1.2.1
+
+The different stages a clearly explained for helping the understang of the convolution network.
+
+# Explanation
+
+![3 layer convolution network](https://miro.medium.com/max/2048/1*1YGLNeWWyEsA9NpNK6Y0UA.jpeg)
+
+This is an example of 3 layers convolution network, in our case, the following stage are implemented :
+    CONV2D -> RELU -> MAXPOOL -> CONV2D -> RELU -> MAXPOOL -> FLATTEN -> FULLYCONNECTED
+
+# Analysis
+
+A small analysis is doned of the epoch (loop of optimization)
+
