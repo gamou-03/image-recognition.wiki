@@ -17,3 +17,9 @@ This is an example of 3 layers convolution network, in our case, the following s
 
 A small analysis is done of the epoch (loop of optimization)
 
+# Implementation
+
+You can use this algorithm for learning another binary problem
+You have to modify :
+	1) The image file : imgpath="..\\images"
+	2) The positive test : positive = "covid" (string in the title of the image defining that match the problem)
