@@ -15,7 +15,8 @@ This is an example of 3 layers convolution network, in our case, the following s
 
 # Analysis
 
-A small analysis is done of the epoch (loop of optimization)
+A small analysis is done of the epoch (loop of optimization), it is display in the sources. The best result is roughly 80% of accuracy, it can be explained due to the small number of data : 351 images (13 images of covid). 
+
 
 # Implementation
 
